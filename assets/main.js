@@ -134,7 +134,7 @@
         id: el.getAttribute("data-pub-id") || "pub-" + index,
         type: el.getAttribute("data-type") || text(".pub-type") || "기타",
         status: el.getAttribute("data-status") || "draft",
-        year: parseInt(el.getAttribute("data-year"), 10) || 0,
+        year: parseInt(el.getAttribute("data-pub-year"), 10) || 0,
         order: parseInt(el.getAttribute("data-order"), 10) || index,
         title: text(".pub-title"),
         abstract: text(".pub-abstract"),
