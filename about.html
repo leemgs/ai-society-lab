@@ -12,6 +12,8 @@
   <meta property="og:description" content="AI Society Research Lab의 미션, 연구 철학, 운영 원칙과 창립자를 소개합니다." />
   <meta property="og:url" content="https://leemgs.github.io/ai-society-lab/about.html" />
   <meta property="og:image" content="https://leemgs.github.io/ai-society-lab/assets/logo.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
@@ -20,7 +22,7 @@
   <div class="container nav-container">
     <div class="logo">
       <a href="index.html" aria-label="홈으로 이동">
-        <img src="assets/logo.svg" alt="AI Society Research Lab 로고" />
+        <img src="assets/logo-mark.svg" alt="" width="36" height="36" />
       </a>
       <div class="logo-text">
         <span>AI SOCIETY LAB</span>
@@ -28,10 +30,10 @@
       </div>
     </div>
     <nav class="nav" aria-label="주요 메뉴">
-      <button class="nav-toggle" aria-label="메뉴 열기">☰</button>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <ul class="nav-links" id="primary-nav">
         <li><a href="index.html">홈</a></li>
-        <li><a href="about.html" class="active">소개</a></li>
+        <li><a href="about.html" class="active" aria-current="page">소개</a></li>
         <li><a href="vision.html">비전</a></li>
         <li><a href="research.html">연구 &amp; 출판</a></li>
         <li><a href="projects.html">프로젝트</a></li>
@@ -185,7 +187,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="logo">
-          <img src="assets/logo.svg" alt="AI Society Research Lab 로고" style="height:30px;" />
+          <img src="assets/logo.svg" alt="AI Society Research Lab 로고" width="120" height="30" style="height:30px;width:auto;" />
         </div>
         <p>
           인간과 AI가 공존하는 미래 사회의 조건을 연구하는 비영리 독립 연구소.

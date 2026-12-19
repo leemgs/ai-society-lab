@@ -41,10 +41,12 @@ Linux, GCC, Glibc, Android, Tizen, GStreamer 등 다양한 오픈소스 생태�
 
 ### 주요 특징
 
-- **일관된 헤더/푸터/내비게이션** 과 접근성(건너뛰기 링크, `aria` 속성, 포커스 스타일)
-- **딥 네이비 기반 디자인** — 그라데이션, 부드러운 카드·버튼 인터랙션, 벡터 로고(`assets/logo.svg`)
+- **일관된 헤더/푸터/내비게이션** 과 접근성(건너뛰기 링크, `aria-current`, `aria-expanded`, 포커스 스타일)
+- **Pretendard 가변 폰트** 로드로 한글 가독성 향상(CDN 실패 시 시스템 폰트로 자동 대체)
+- **딥 네이비 기반 디자인** — 그라데이션, 부드러운 카드·버튼 인터랙션, 벡터 로고(`assets/logo.svg`, 헤더용 심볼 `assets/logo-mark.svg`)
+- **연구 & 출판 아카이브 도구** — 키워드 검색, 유형/발행 상태 필터 칩(건수 표시), 정렬(최신·제목·유형), 저장(★, 브라우저 `localStorage`), 현재 결과 **CSV 내보내기**, 빈 결과 안내와 필터 초기화
 - **스크롤 등장 애니메이션** (`IntersectionObserver`) 및 `prefers-reduced-motion` 존중
-- **SEO/공유 최적화** — Open Graph 메타, `sitemap.xml`, `robots.txt`, 사용자 정의 `404.html`
+- **SEO/공유 최적화** — Open Graph 메타, `sitemap.xml`(lastmod 포함), `robots.txt`, 하위 경로에서도 리소스가 깨지지 않는 절대 경로 기반 `404.html`
 
 ---
 
@@ -62,15 +64,17 @@ Linux, GCC, Glibc, Android, Tizen, GStreamer 등 다양한 오픈소스 생태�
 ├── robots.txt          # 크롤러 안내
 ├── sitemap.xml         # 사이트맵
 ├── assets
-│   ├── style.css       # 전체 스타일 + 확장 컴포넌트
-│   ├── main.js         # 공통 스크립트(내비/리빌/맨 위로/연도)
-│   ├── logo.svg        # 로고
+│   ├── style.css       # 전체 스타일 + 확장 컴포넌트 + 아카이브 도구 UI
+│   ├── main.js         # 공통 스크립트(내비/리빌/맨 위로/연도/출판물 검색·필터·CSV)
+│   ├── logo.svg        # 워드마크 로고(푸터·OG 이미지)
+│   ├── logo-mark.svg   # 심볼 로고(헤더)
 │   ├── favicon.svg     # 파비콘
 │   └── illustrations   # 홈 인포그래픽 SVG (hero, 카드)
 ├── docs                # 리포트·워킹페이퍼 등 산출물
 │   ├── IssueBrief_2025_Chatbot_Risk.pdf
 │   ├── ResearchReport_2025_Template.docx
-│   └── WorkingPaper_NAND_ModelScaling.docx
+│   ├── WorkingPaper_NAND_ModelScaling.docx
+│   └── WorkingPaper_2025_EarlyWarning.docx
 └── README.md
 ```
 

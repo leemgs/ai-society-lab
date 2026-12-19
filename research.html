@@ -12,6 +12,8 @@
   <meta property="og:description" content="AI 기반 사회에 대한 이슈 브리프·워킹페이퍼·리포트 아카이브." />
   <meta property="og:url" content="https://leemgs.github.io/ai-society-lab/research.html" />
   <meta property="og:image" content="https://leemgs.github.io/ai-society-lab/assets/logo.svg" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="assets/style.css" />
 </head>
 <body>
@@ -20,7 +22,7 @@
   <div class="container nav-container">
     <div class="logo">
       <a href="index.html" aria-label="홈으로 이동">
-        <img src="assets/logo.svg" alt="AI Society Research Lab 로고" />
+        <img src="assets/logo-mark.svg" alt="" width="36" height="36" />
       </a>
       <div class="logo-text">
         <span>AI SOCIETY LAB</span>
@@ -28,12 +30,12 @@
       </div>
     </div>
     <nav class="nav" aria-label="주요 메뉴">
-      <button class="nav-toggle" aria-label="메뉴 열기">☰</button>
-      <ul class="nav-links">
+      <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="primary-nav">☰</button>
+      <ul class="nav-links" id="primary-nav">
         <li><a href="index.html">홈</a></li>
         <li><a href="about.html">소개</a></li>
         <li><a href="vision.html">비전</a></li>
-        <li><a href="research.html" class="active">연구 &amp; 출판</a></li>
+        <li><a href="research.html" class="active" aria-current="page">연구 &amp; 출판</a></li>
         <li><a href="projects.html">프로젝트</a></li>
         <li><a href="contact.html">연락처</a></li>
       </ul>
@@ -102,14 +104,40 @@
         함께 정식 링크로 갱신됩니다.
       </p>
 
-      <div class="pub-list">
-        <article class="pub-item hover-raise">
+      <div class="archive-tools" id="archive-tools" hidden>
+        <div class="archive-search">
+          <svg class="archive-search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <label class="sr-only" for="pub-search">출판물 검색</label>
+          <input id="pub-search" type="search" placeholder="제목·초록·유형으로 검색 (예: 챗봇, NAND, 조기경보)" autocomplete="off" />
+          <button type="button" id="pub-search-clear" aria-label="검색어 지우기" hidden>✕</button>
+        </div>
+        <div class="archive-row">
+          <div class="filter-chips" id="pub-type-filter" role="group" aria-label="출판물 유형 필터"></div>
+          <div class="filter-chips" id="pub-status-filter" role="group" aria-label="발행 상태 필터"></div>
+          <label class="archive-sort" for="pub-sort"><span>정렬</span>
+            <select id="pub-sort">
+              <option value="newest">최신순</option>
+              <option value="title">제목순</option>
+              <option value="type">유형순</option>
+            </select>
+          </label>
+          <button type="button" class="archive-btn" id="pub-bookmark-only" aria-pressed="false">★ 저장됨만</button>
+          <button type="button" class="archive-btn" id="pub-export">⬇ CSV 내보내기</button>
+        </div>
+        <p class="archive-status" id="archive-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="pub-list" id="pub-list">
+        <article class="pub-item hover-raise" data-pub-id="issue-brief-2025-chatbot-risk" data-type="Issue Brief" data-status="published" data-year="2025" data-order="0">
           <div class="pub-header">
             <div class="pub-meta">
               <span class="pub-year">2025</span>
               <span class="pub-type">Issue Brief</span>
             </div>
-            <span class="pub-status status-published">발행 완료</span>
+            <div class="pub-header-actions">
+              <span class="pub-status status-published">발행 완료</span>
+              <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
+            </div>
           </div>
           <h3 class="pub-title">생성형 AI 챗봇과 자살 유도 리스크 분석 및 보호 설계 가이드</h3>
           <p class="pub-abstract">
@@ -119,37 +147,48 @@
           <a class="pub-link" href="docs/IssueBrief_2025_Chatbot_Risk.pdf" target="_blank" rel="noopener">PDF 다운로드 →</a>
         </article>
 
-        <article class="pub-item hover-raise delay-1">
+        <article class="pub-item hover-raise delay-1" data-pub-id="research-report-2025-llm-infra" data-type="Research Report" data-status="draft" data-year="2025" data-order="1">
           <div class="pub-header">
             <div class="pub-meta">
               <span class="pub-year">2025</span>
               <span class="pub-type">Research Report</span>
             </div>
-            <span class="pub-status status-draft">Draft</span>
+            <div class="pub-header-actions">
+              <span class="pub-status status-draft">Draft</span>
+              <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
+            </div>
           </div>
           <h3 class="pub-title">LLM 모델 규모 증가에 따른 GPU·NAND·HDD 수요 시뮬레이션</h3>
           <p class="pub-abstract">
             모델 크기, 학습 주기, 데이터 보존 정책을 변수로 설정하여
             인프라 수요 변화를 시나리오 기반으로 분석합니다.
           </p>
-          <a class="pub-link" href="docs/ResearchReport_2025_Template.docx" download>초안(Word) 다운로드 →</a>
+          <a class="pub-link" href="docs/ResearchReport_2025_Template.docx" download>리포트 템플릿(Word) 다운로드 →</a>
         </article>
 
-        <article class="pub-item hover-raise delay-2">
+        <article class="pub-item hover-raise delay-2" data-pub-id="working-paper-2025-early-warning" data-type="Working Paper" data-status="draft" data-year="2025" data-order="2">
           <div class="pub-header">
             <div class="pub-meta">
               <span class="pub-year">2025</span>
               <span class="pub-type">Working Paper</span>
             </div>
-            <span class="pub-status status-draft">작성 중</span>
+            <div class="pub-header-actions">
+              <span class="pub-status status-draft">작성 중</span>
+              <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
+            </div>
           </div>
           <h3 class="pub-title">AI 기반 행동 중심 조기경보 체계 설계 개념</h3>
           <p class="pub-abstract">
             기존 조기경보가 ‘알림 전달’ 중심이었다면, 본 개념은 ‘행동 실행’ 중심 구조를 정의하고
             재난·위기 커뮤니케이션에서 AI의 역할을 탐색합니다.
           </p>
-          <a class="pub-link" href="docs/WorkingPaper_NAND_ModelScaling.docx" download>워킹페이퍼 초안(Word) 다운로드 →</a>
+          <a class="pub-link" href="docs/WorkingPaper_2025_EarlyWarning.docx" download>워킹페이퍼 템플릿(Word) 다운로드 →</a>
         </article>
+      </div>
+
+      <div class="archive-empty" id="archive-empty" hidden>
+        <p>조건에 맞는 출판물이 없습니다. 검색어나 필터를 바꿔 보세요.</p>
+        <button type="button" class="btn ghost" id="archive-reset">필터 초기화</button>
       </div>
     </div>
   </section>
@@ -176,7 +215,7 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <div class="logo">
-          <img src="assets/logo.svg" alt="AI Society Research Lab 로고" style="height:30px;" />
+          <img src="assets/logo.svg" alt="AI Society Research Lab 로고" width="120" height="30" style="height:30px;width:auto;" />
         </div>
         <p>
           인간과 AI가 공존하는 미래 사회의 조건을 연구하는 비영리 독립 연구소.
