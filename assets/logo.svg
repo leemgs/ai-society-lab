@@ -1,13 +1,11 @@
-<svg width="160" height="40" viewBox="0 0 160 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="1" y="1" width="38" height="38" rx="10" fill="#020617" stroke="#38BDF8" stroke-width="1.2"/>
-  <circle cx="13" cy="13" r="4" fill="#38BDF8"/>
-  <circle cx="27" cy="27" r="4" fill="#A855F7"/>
-  <path d="M13 13L27 27" stroke="#F97316" stroke-width="1.2" stroke-linecap="round"/>
-  <path d="M10 28C10 20 19 15 27 14" stroke="#64748B" stroke-width="0.9" stroke-linecap="round" stroke-dasharray="2 3"/>
-  <text x="50" y="16" fill="#E5E7EB" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="11" letter-spacing="1.5">
-    AI SOCIETY
-  </text>
-  <text x="50" y="29" fill="#9CA3AF" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="8">
-    RESEARCH LAB
-  </text>
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="44" viewBox="0 0 220 44" fill="none">
+  <rect x="0.75" y="2.75" width="38.5" height="38.5" rx="3" fill="#0B1220" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.5"/>
+  <path d="M8 33.5V23.5h4.5v10" fill="none" stroke="#E2E8F0" stroke-width="1.4"/>
+  <path d="M14.5 33.5V14.5h6v19" fill="none" stroke="#38BDF8" stroke-width="1.6"/>
+  <path d="M22.5 33.5V19h5v14.5" fill="none" stroke="#E2E8F0" stroke-width="1.4"/>
+  <path d="M29.5 33.5V26h3v7.5" fill="none" stroke="#94A3B8" stroke-width="1.2"/>
+  <path d="M8 33.5h25" stroke="#E2E8F0" stroke-width="1.2"/>
+  <circle cx="17.5" cy="14.5" r="2.1" fill="#38BDF8"/>
+  <text x="50" y="19" fill="#F1F5F9" font-family="Arial, Helvetica, sans-serif" font-size="12.5" font-weight="700" letter-spacing="2">AI SOCIETY</text>
+  <text x="50" y="32" fill="#94A3B8" font-family="Arial, Helvetica, sans-serif" font-size="8.2" letter-spacing="1.8">RESEARCH LAB</text>
 </svg>

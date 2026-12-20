@@ -110,8 +110,21 @@
     if (!items.length) return;
 
     var STORE_KEY = "aislab-bookmarks-v1";
-    var TYPE_ORDER = { "Issue Brief": 0, "Research Report": 1, "Working Paper": 2 };
-    var STATUS_LABEL = { published: "발행 완료", draft: "초안 · 작성 중" };
+    var TYPE_ORDER = {
+      "Journal Article": 0,
+      "Conference Paper": 1,
+      "Preprint": 2,
+      "Manuscript": 3,
+      "Working Paper": 4,
+      "Issue Brief": 5,
+    };
+    var STATUS_LABEL = {
+      published: "발행 완료",
+      preprint: "프리프린트",
+      review: "심사 중",
+      prep: "투고 준비",
+      draft: "초안 · 작성 중",
+    };
 
     var state = {
       query: "",

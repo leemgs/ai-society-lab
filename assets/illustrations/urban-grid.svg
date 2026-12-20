@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-label="도시의 건축선과 데이터 연결망을 형상화한 추상 인포그래픽">
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#94A3B8" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <pattern id="win" width="9" height="12" patternUnits="userSpaceOnUse">
+      <rect x="2" y="3" width="4" height="6" fill="#38BDF8" fill-opacity="0.16"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0B1220" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0B1220" stop-opacity="0.85"/>
+    </linearGradient>
+    <linearGradient id="towerA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#111D33"/>
+      <stop offset="1" stop-color="#0B1220"/>
+    </linearGradient>
+    <linearGradient id="towerB" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0F1A2D"/>
+      <stop offset="1" stop-color="#0A111F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="820" fill="url(#grid)"/>
+
+  <!-- axes and measurement ticks -->
+  <g stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1">
+    <path d="M70 96h1060M70 96v-12M1130 96v-12M70 640h1060"/>
+    <path d="M70 640v-544M1130 640V96" stroke-dasharray="3 7"/>
+  </g>
+  <g fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" letter-spacing="2.5" opacity="0.78">
+    <text x="70" y="76">URBAN DATA SECTION · 37.26N / 127.05E</text>
+    <text x="924" y="76">GRID 04 / 2026</text>
+    <text x="70" y="670">HUMAN · INSTITUTION · INFRASTRUCTURE</text>
+  </g>
+
+  <!-- horizon / data lanes -->
+  <g stroke="#38BDF8" stroke-opacity="0.35" fill="none" stroke-width="1.2">
+    <path d="M70 640H1130"/>
+    <path d="M70 700C260 660 430 725 610 682S960 640 1130 688" stroke-opacity="0.22"/>
+    <path d="M70 738C300 700 470 760 660 712S980 676 1130 726" stroke-opacity="0.14" stroke-dasharray="4 8"/>
+  </g>
+
+  <!-- left cluster -->
+  <g>
+    <rect x="108" y="356" width="120" height="284" fill="url(#towerB)" stroke="#94A3B8" stroke-opacity="0.55" stroke-width="1.4"/>
+    <rect x="116" y="368" width="104" height="264" fill="url(#win)" opacity="0.7"/>
+    <path d="M108 356h120M108 396h120M168 356v284" stroke="#94A3B8" stroke-opacity="0.34" stroke-width="1"/>
+
+    <rect x="244" y="226" width="146" height="414" fill="url(#towerA)" stroke="#CBD5E1" stroke-opacity="0.62" stroke-width="1.6"/>
+    <rect x="254" y="240" width="126" height="392" fill="url(#win)" opacity="0.85"/>
+    <path d="M244 226h146M244 280h146M244 548h146M317 226v414" stroke="#CBD5E1" stroke-opacity="0.3" stroke-width="1"/>
+    <path d="M317 190v36M309 198h16M311 186h12" stroke="#38BDF8" stroke-width="1.6" fill="none"/>
+    <circle cx="317" cy="182" r="4" fill="#38BDF8"/>
+
+    <rect x="404" y="426" width="108" height="214" fill="url(#towerB)" stroke="#94A3B8" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="412" y="438" width="92" height="194" fill="url(#win)" opacity="0.55"/>
+    <path d="M404 426h108M458 426v214" stroke="#94A3B8" stroke-opacity="0.28" stroke-width="1"/>
+  </g>
+
+  <!-- right cluster -->
+  <g>
+    <rect x="700" y="390" width="118" height="250" fill="url(#towerB)" stroke="#94A3B8" stroke-opacity="0.52" stroke-width="1.3"/>
+    <rect x="708" y="402" width="102" height="230" fill="url(#win)" opacity="0.65"/>
+    <path d="M700 390h118M759 390v250" stroke="#94A3B8" stroke-opacity="0.3" stroke-width="1"/>
+
+    <rect x="834" y="252" width="150" height="388" fill="url(#towerA)" stroke="#CBD5E1" stroke-opacity="0.6" stroke-width="1.6"/>
+    <rect x="844" y="266" width="130" height="366" fill="url(#win)" opacity="0.8"/>
+    <path d="M834 252h150M834 312h150M834 566h150M909 252v388" stroke="#CBD5E1" stroke-opacity="0.3" stroke-width="1"/>
+    <path d="M909 212v40M900 222h18" stroke="#38BDF8" stroke-width="1.6"/>
+    <circle cx="909" cy="206" r="4" fill="#38BDF8"/>
+
+    <rect x="1000" y="454" width="92" height="186" fill="url(#towerB)" stroke="#94A3B8" stroke-opacity="0.5" stroke-width="1.3"/>
+    <rect x="1007" y="465" width="78" height="168" fill="url(#win)" opacity="0.5"/>
+    <path d="M1000 454h92" stroke="#94A3B8" stroke-opacity="0.3" stroke-width="1"/>
+  </g>
+
+  <!-- central network lattice -->
+  <g fill="none" stroke-width="1.3">
+    <path d="M317 182L559 300L909 206" stroke="#38BDF8" stroke-opacity="0.75"/>
+    <path d="M317 182L559 468L909 206" stroke="#7DD3FC" stroke-opacity="0.38"/>
+    <path d="M244 400L559 300L834 420" stroke="#94A3B8" stroke-opacity="0.4"/>
+    <path d="M404 480L559 468L700 470" stroke="#94A3B8" stroke-opacity="0.35"/>
+    <path d="M559 300V640" stroke="#38BDF8" stroke-opacity="0.4" stroke-dasharray="3 7"/>
+    <path d="M559 468V640" stroke="#7DD3FC" stroke-opacity="0.28" stroke-dasharray="2 8"/>
+  </g>
+  <g>
+    <circle cx="559" cy="300" r="7" fill="#0B1220" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="559" cy="468" r="5" fill="#0B1220" stroke="#7DD3FC" stroke-width="1.6"/>
+    <circle cx="244" cy="400" r="3.5" fill="#CBD5E1"/>
+    <circle cx="834" cy="420" r="3.5" fill="#CBD5E1"/>
+    <circle cx="559" cy="640" r="4.5" fill="#0B1220" stroke="#38BDF8" stroke-width="1.6"/>
+    <rect x="514" y="274" width="90" height="22" fill="#0B1220" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="524" y="289" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">NODE 01</text>
+    <rect x="574" y="446" width="90" height="22" fill="#0B1220" stroke="#7DD3FC" stroke-opacity="0.4" stroke-width="1"/>
+    <text x="584" y="461" fill="#7DD3FC" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.2">AUDIT 02</text>
+  </g>
+
+  <!-- bottom fade -->
+  <rect x="0" y="640" width="1200" height="180" fill="url(#fade)" opacity="0.7"/>
+</svg>

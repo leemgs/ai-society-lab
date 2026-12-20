@@ -1,8 +1,7 @@
 # AI Society Research Lab
 
-> 인간과 AI가 공존하는 **미래 AI 기반 사회**의 조건을 연구하는 비영리 독립 연구소 웹사이트입니다.
-> 온디바이스·엣지 AI와 디지털 인프라(NAND·DRAM·HDD·GPU)에서 출발해, AI가 사회·경제·개인에
-> 미치는 영향과 안전성·거버넌스까지 하나의 프레임으로 다룹니다.
+> AI 거버넌스·위험, 생성형 AI의 출처·검증, 증거 기반 감사·평가, 지속가능한 온디바이스 AI 시스템을
+> 하나의 프레임으로 연구하는 **비영리 독립 연구 이니셔티브** 웹사이트입니다.
 
 **Live:** https://leemgs.github.io/ai-society-lab/
 
@@ -12,12 +11,17 @@
 
 ## 👤 창립자 (Founder)
 
-**Geunsik Lim (임근식), Ph.D.** — Founder & Director, On-Device AI & Systems Researcher
+**Geunsik Lim (임근식), Ph.D.** — Founder & Director, Systems & On-Device AI Researcher
 
-임베디드 기기를 위한 시스템 소프트웨어와 온디바이스 AI를 오랜 기간 연구해 온 시스템 소프트웨어
-엔지니어입니다. 신경망을 스트림 파이프라인의 필터로 처리하는 온디바이스 AI 프레임워크
-**NNStreamer**의 핵심 연구자로, 이 성과로 **Samsung Best Paper Award (2021)** 를 수상했습니다.
-Linux, GCC, Glibc, Android, Tizen, GStreamer 등 다양한 오픈소스 생태계에 기여해 왔습니다.
+성균관대학교 정보통신대학원(DC-Lab)에서 박사학위를 받고, 삼성전자에서 임베디드 플랫폼·운영체제·온디바이스 AI
+시스템을 연구해 온 시스템 소프트웨어 연구자입니다. 신경망을 스트림 파이프라인의 필터로 처리하는 온디바이스 AI
+프레임워크 **NNStreamer**의 핵심 연구자로 **Samsung Best Paper Award (2021, Gold)** 를 수상했으며,
+IEEE CE Chester Sall Award(2016)를 비롯해 Linux, GCC, Glibc, Android, Tizen, GStreamer 등 오픈소스 생태계에
+기여해 왔습니다.
+
+최근에는 MIT AI Risk Initiative 델파이 조사(arXiv:2606.04490)의 국제 전문가 평가위원·공저자,
+NIA 인공지능정책실·KEA 국가인적자원개발컨소시엄 자문, University of Oxford 글로벌 AI 거버넌스 전문가 설문 참여,
+IEEE CTSoc MDA-TC 위원·ICCE 2027 TPC 활동을 병행하고 있습니다.
 
 - GitHub: https://github.com/leemgs
 - LinkedIn: https://www.linkedin.com/in/leemgs/
@@ -29,24 +33,31 @@ Linux, GCC, Glibc, Android, Tizen, GStreamer 등 다양한 오픈소스 생태�
 ## 🔍 사이트 구성
 
 멀티 페이지 정적 사이트이며, 공통 스타일과 스크립트를 `assets/`에서 관리합니다.
+2026년 12월 **도시·건축 에디토리얼(Urban Editorial)** UI로 전면 개편했습니다.
 
 | 페이지 | 파일 | 내용 |
 | --- | --- | --- |
-| 홈 | `index.html` | 비전 히어로, 연구소 개요, 포커스 영역, 미래 사회 질문, 창립자, CTA |
-| 소개 | `about.html` | 미션·연구 철학·운영 원칙·창립자 상세 |
-| 비전 | `vision.html` | 미래 AI 사회 비전, 다섯 기둥, 연구 로드맵 |
-| 연구 & 출판 | `research.html` | 연구 축(Themes)과 이슈 브리프·워킹페이퍼 아카이브 |
-| 프로젝트 | `projects.html` | 오픈 프로젝트·도구 개요 |
-| 연락처 | `contact.html` | 연결 채널·협업 안내 |
+| 홈 | `index.html` | 다크 히어로(도시 데이터 섹션), 미션, 4개 연구 축, 지표, 최근 연구, 자문·학술 활동, 창립자, CTA |
+| 소개 | `about.html` | 미션·연구 철학·운영 원칙, 창립자 상세, 정책 자문·국제 연구·학술 활동 전체 이력 |
+| 비전 | `vision.html` | 2035 비전, 다섯 기둥, 3단계 연구 로드맵 |
+| 연구 & 출판 | `research.html` | 4개 연구 축 상세 + 출판·원고 아카이브(검색·필터·정렬·저장·CSV) |
+| 프로젝트 | `projects.html` | Trust/Provenance/Audit, Policy, Systems 3개 그룹의 공개 저장소·벤치마크 |
+| 연락처 | `contact.html` | 연결 채널, 협업 주제, 위치 |
+| 404 | `404.html` | 하위 경로에서도 리소스가 깨지지 않는 절대 경로 기반 오류 페이지 |
 
 ### 주요 특징
 
-- **일관된 헤더/푸터/내비게이션** 과 접근성(건너뛰기 링크, `aria-current`, `aria-expanded`, 포커스 스타일)
-- **Pretendard 가변 폰트** 로드로 한글 가독성 향상(CDN 실패 시 시스템 폰트로 자동 대체)
-- **딥 네이비 기반 디자인** — 그라데이션, 부드러운 카드·버튼 인터랙션, 벡터 로고(`assets/logo.svg`, 헤더용 심볼 `assets/logo-mark.svg`)
-- **연구 & 출판 아카이브 도구** — 키워드 검색, 유형/발행 상태 필터 칩(건수 표시), 정렬(최신·제목·유형), 저장(★, 브라우저 `localStorage`), 현재 결과 **CSV 내보내기**, 빈 결과 안내와 필터 초기화
-- **스크롤 등장 애니메이션** (`IntersectionObserver`) 및 `prefers-reduced-motion` 존중
-- **SEO/공유 최적화** — Open Graph 메타, `sitemap.xml`(lastmod 포함), `robots.txt`, 하위 경로에서도 리소스가 깨지지 않는 절대 경로 기반 `404.html`
+- **도시·건축 에디토리얼 디자인 시스템** — 쿨 콘크리트(`#F4F6F8`)·딥 잉크(`#0B1220`)·화이트 서피스, 1px 헤어라인,
+  건축 그리드/라인 모티프, 시그널 블루(`#1D4ED8`) 포인트, 절제된 그림자와 각진 모서리
+- **타이포그래피** — 한글 `Pretendard Variable`, 디스플레이 `Space Grotesk`, 라벨 `IBM Plex Mono` (CDN 실패 시 시스템 폰트 대체)
+- **싱글라인 스티키 내비게이션** — 데스크톱에서 `white-space: nowrap` 단일 행, 860px 이하에서는 드로어 메뉴
+- **반응형·무오버플로** — 데스크톱·태블릿·모바일에서 가로 스크롤 0, `word-break: keep-all`
+- **벡터 아이덴티티** — 건축 스카이라인 모티프의 `logo-mark.svg`·`logo.svg`·`favicon.svg`, `illustrations/urban-grid.svg`
+- **연구 & 출판 아카이브 도구** — 키워드 검색, 유형/상태 필터 칩(건수 표시), 정렬(최신·제목·유형), 저장(★, `localStorage`),
+  현재 결과 **CSV 내보내기**, 빈 결과 안내와 필터 초기화
+- **접근성** — 건너뛰기 링크, `aria-current`, `aria-expanded`, 포커스 스타일, `prefers-reduced-motion` 존중
+- **SEO/공유** — Open Graph·Twitter 메타, 절대 경로 기반 `404.html`, `sitemap.xml`(lastmod), `robots.txt`
+- **캐시 무효화** — 모든 CSS/JS 링크에 `?v=20261220-1` 버전 쿼리
 
 ---
 
@@ -57,24 +68,21 @@ Linux, GCC, Glibc, Android, Tizen, GStreamer 등 다양한 오픈소스 생태�
 ├── index.html          # 홈
 ├── about.html          # 소개
 ├── vision.html         # 비전 & 로드맵
-├── research.html       # 연구 & 출판
+├── research.html       # 연구 & 출판 (아카이브 도구 포함)
 ├── projects.html       # 프로젝트
 ├── contact.html        # 연락처
 ├── 404.html            # 사용자 정의 오류 페이지
 ├── robots.txt          # 크롤러 안내
 ├── sitemap.xml         # 사이트맵
 ├── assets
-│   ├── style.css       # 전체 스타일 + 확장 컴포넌트 + 아카이브 도구 UI
+│   ├── style.css       # 도시적 디자인 시스템 + 확장 컴포넌트 + 아카이브 도구 UI
 │   ├── main.js         # 공통 스크립트(내비/리빌/맨 위로/연도/출판물 검색·필터·CSV)
-│   ├── logo.svg        # 워드마크 로고(푸터·OG 이미지)
+│   ├── logo.svg        # 워드마크 로고(푸터)
 │   ├── logo-mark.svg   # 심볼 로고(헤더)
 │   ├── favicon.svg     # 파비콘
-│   └── illustrations   # 홈 인포그래픽 SVG (hero, 카드)
-├── docs                # 리포트·워킹페이퍼 등 산출물
-│   ├── IssueBrief_2025_Chatbot_Risk.pdf
-│   ├── ResearchReport_2025_Template.docx
-│   ├── WorkingPaper_NAND_ModelScaling.docx
-│   └── WorkingPaper_2025_EarlyWarning.docx
+│   ├── founder.jpg     # 창립자 프로필 사진
+│   └── illustrations
+│       └── urban-grid.svg  # 히어로 도시 데이터 섹션 인포그래픽
 └── README.md
 ```
 
