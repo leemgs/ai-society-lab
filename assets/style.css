@@ -1899,9 +1899,10 @@ main {
   font-size: 1.02rem;
   margin-bottom: 0.5rem;
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 0.6rem;
+  gap: 0.15rem 0.6rem;
 }
 
 .project-title .repo {
