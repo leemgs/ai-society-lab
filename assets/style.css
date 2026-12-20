@@ -1827,6 +1827,14 @@ main {
   color: var(--ink);
 }
 
+.pub-note {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.02em;
+  color: var(--faint);
+}
+
 .pub-venue {
   font-size: 0.82rem;
   color: var(--muted);
