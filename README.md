@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/repo-logo.svg" alt="ai-society-lab logo" width="100%">
+</p>
+
 # AI Society Research Lab
 
 > AI 거버넌스·위험, 생성형 AI의 출처·검증, 증거 기반 감사·평가, 지속가능한 온디바이스 AI 시스템을
