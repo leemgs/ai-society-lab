@@ -59,9 +59,9 @@ IEEE CTSoc MDA-TC 위원·ICCE 2027 TPC 활동을 병행하고 있습니다.
 - **벡터 아이덴티티** — 건축 스카이라인 모티프의 `logo-mark.svg`·`logo.svg`·`favicon.svg`, `illustrations/urban-grid.svg`
 - **연구 & 출판 아카이브 도구** — 키워드 검색, 유형/상태 필터 칩(건수 표시), 정렬(최신·제목·유형), 저장(★, `localStorage`),
   현재 결과 **CSV 내보내기**, 빈 결과 안내와 필터 초기화
-- **접근성** — 건너뛰기 링크, `aria-current`, `aria-expanded`, 포커스 스타일, `prefers-reduced-motion` 존중
+- **접근성** — 건너뛰기 링크, `aria-current`, `aria-expanded`, 포커스 스타일, 숨겨진 맨 위로 버튼의 키보드 포커스 방지, `prefers-reduced-motion` 존중
 - **SEO/공유** — Open Graph·Twitter 메타, 절대 경로 기반 `404.html`, `sitemap.xml`(lastmod), `robots.txt`
-- **캐시 무효화** — 모든 CSS/JS 링크에 `?v=20261220-4` 버전 쿼리
+- **캐시 무효화** — 모든 CSS/JS 링크에 `?v=20261229-1` 버전 쿼리
 
 ---
 
