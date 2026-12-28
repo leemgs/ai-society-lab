@@ -61,7 +61,7 @@ IEEE CTSoc MDA-TC 위원·ICCE 2027 TPC 활동을 병행하고 있습니다.
   현재 결과 **CSV 내보내기**, 빈 결과 안내와 필터 초기화
 - **접근성** — 건너뛰기 링크, `aria-current`, `aria-expanded`, 포커스 스타일, `prefers-reduced-motion` 존중
 - **SEO/공유** — Open Graph·Twitter 메타, 절대 경로 기반 `404.html`, `sitemap.xml`(lastmod), `robots.txt`
-- **캐시 무효화** — 모든 CSS/JS 링크에 `?v=20261220-1` 버전 쿼리
+- **캐시 무효화** — 모든 CSS/JS 링크에 `?v=20261220-4` 버전 쿼리
 
 ---
 
@@ -100,6 +100,18 @@ IEEE CTSoc MDA-TC 위원·ICCE 2027 TPC 활동을 병행하고 있습니다.
 python -m http.server 8000
 # 브라우저에서 http://localhost:8000 접속
 ```
+
+> `404.html`은 `/ai-society-lab/...` 절대 경로를 사용하므로 로컬 서버 루트에서는 스타일이 적용되지 않을 수 있습니다
+> (GitHub Pages 게시 주소에서 정상 동작).
+
+빌드 단계나 자동화된 테스트는 없습니다. 변경 후에는 다음 정도를 확인하면 됩니다.
+
+```bash
+node --check assets/main.js                                         # 스크립트 문법 확인
+python3 -c "import xml.dom.minidom as m; m.parse('sitemap.xml')"   # 사이트맵 XML 확인
+```
+
+CSS/JS를 수정하면 각 HTML의 `?v=` 버전 쿼리를 함께 올리고, 페이지를 추가·수정하면 `sitemap.xml`의 `lastmod`를 갱신하세요.
 
 ---
 
