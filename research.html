@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="assets/style.css?v=20261229-1" />
+  <link rel="stylesheet" href="assets/style.css?v=20270101-1" />
   <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
@@ -63,10 +63,20 @@
       <div class="subtle-divider"></div>
       <p class="section-lead">
         AI 거버넌스와 위험, 생성형 AI의 출처·검증, 증거 기반 감사·평가, 그리고 지속가능한 시스템까지 —
-        네 개의 연구 축과 2026년 12월 기준 공개 출판·원고 아카이브입니다.
+        네 개의 연구 축과 <strong>2027년 1월 1일 기준</strong> 공개 출판·원고 아카이브입니다.
       </p>
     </div>
   </section>
+
+  <nav class="pipe-nav" aria-label="연구 페이지 바로가기">
+    <div class="container pipe-nav-inner">
+      <a class="pipe-link" href="#governance"><span class="pipe-idx">01</span>거버넌스·위험</a>
+      <a class="pipe-link" href="#provenance"><span class="pipe-idx">02</span>출처·진정성</a>
+      <a class="pipe-link" href="#audit"><span class="pipe-idx">03</span>감사·평가</a>
+      <a class="pipe-link" href="#systems"><span class="pipe-idx">04</span>지속가능한 시스템</a>
+      <a class="pipe-link" href="#archive"><span class="pipe-idx">ALL</span>출판·원고 아카이브 (27)</a>
+    </div>
+  </nav>
 
   <section class="section">
     <div class="container reveal">
@@ -91,8 +101,8 @@
           </p>
           <ul class="theme-works">
             <li><a href="https://arxiv.org/abs/2606.04490" target="_blank" rel="noopener">Prioritization of Risks from Artificial Intelligence: A Delphi Study of 272 International Experts</a> — arXiv:2606.04490</li>
-            <li>NIA 한국지능정보사회진흥원 AI 정책실 초청 전문가 자문 (2026.12.18)</li>
-            <li>University of Oxford · UCD 글로벌 AI 거버넌스 전문가 설문 참여 (2026.12)</li>
+            <li>NIA 한국지능정보사회진흥원 AI 정책실 초청 전문가 자문 (2026.12.18) — 델파이 참여 경험, 국내 AI 위험 우선순위 설정 시 유의점, 「인공지능기본법」 고영향 AI·안전성·투명성 의무와의 대조 및 국내 AI 위험관리체계 구성 방향 자문</li>
+            <li>University of Oxford · UCD 「Global Governance of AI」 글로벌 AI 거버넌스 전문가 설문 참여 (2026.12)</li>
             <li>KEA 국가인적자원개발컨소시엄 전문가 자문위원 (2024–2026)</li>
           </ul>
         </div>
@@ -113,8 +123,8 @@
             오류를 줄입니다.
           </p>
           <ul class="theme-works">
-            <li><a href="https://github.com/leemgs/truthprint" target="_blank" rel="noopener">Truthprint</a> — ACL ARR 2027 투고 준비</li>
-            <li><a href="https://github.com/leemgs/vigil" target="_blank" rel="noopener">VIGIL</a> — ACL ARR 2027 투고 준비</li>
+            <li><a href="https://github.com/leemgs/truthprint" target="_blank" rel="noopener">Truthprint</a> — ACL ARR 2027 (January) 제출 · 심사 중 (2026.12.31)</li>
+            <li><a href="https://github.com/leemgs/vigil" target="_blank" rel="noopener">VIGIL</a> — IJCAI 2027 Main Track 제출 · 심사 중 (2026.12.31)</li>
           </ul>
         </div>
       </div>
@@ -134,7 +144,7 @@
             SituationCatch-Bench는 상황 정보의 누락·손상이 판단에 미치는 영향을 진단합니다.
           </p>
           <ul class="theme-works">
-            <li><a href="https://github.com/leemgs/semantos" target="_blank" rel="noopener">SemantOS</a> — ACL ARR 2027 투고 준비</li>
+            <li><a href="https://github.com/leemgs/semantos" target="_blank" rel="noopener">SemantOS</a> — ACL ARR 2027 (January) 제출 · 심사 중 (2026.12.31)</li>
             <li><a href="https://github.com/leemgs/lexsense" target="_blank" rel="noopener">LexSense</a> — Language Resources and Evaluation 심사 중</li>
             <li><a href="https://github.com/leemgs/raise" target="_blank" rel="noopener">RAISE</a> — IEEE THMS 심사 중</li>
             <li><a href="https://github.com/leemgs/sage" target="_blank" rel="noopener">SAGE / SituationCatch-Bench</a> — 공개 벤치마크·연구 산출물</li>
@@ -153,15 +163,20 @@
           <p>
             클라우드에 의존하지 않고 기기에서 동작하는 AI, 그리고 폭증하는 메모리·연산·전력 수요를
             줄이는 시스템 설계를 연구합니다. NNStreamer에서 시작한 온디바이스 AI 연구는 계층 메모리
-            오케스트레이션(ORION, RAMSES, SAGE-MM), 적응형 전력관리(UATimer), 클라우드 네이티브
-            신뢰성(ReLiX), 초저전력 IoT 음향 인식(EARS)으로 확장되었습니다.
+            오케스트레이션(ORION, RAMSES, SAGE-MM, HMS), 적응형 전력관리(UATimer), 클라우드 네이티브
+            신뢰성(ReLiX), 초저전력 IoT 음향 인식(EARS)으로 확장되었고, 2026년에는 Linux 커널의
+            정적분석 경고 이동(Smatch, 14년)과 NUMA 에뮬레이션의 왜곡 한계를 재현·감사하는 시스템 검증 연구를 더했습니다.
           </p>
           <ul class="theme-works">
-            <li><a href="https://github.com/leemgs/orion" target="_blank" rel="noopener">ORION</a> — Nature Computational Science 심사 중</li>
+            <li><a href="https://github.com/leemgs/orion" target="_blank" rel="noopener">ORION</a> — Nature Electronics 재투고 준비 · Nature Computational Science 편집 결정(2026.12.23)</li>
+            <li><a href="https://github.com/leemgs/linux-smatch-drift" target="_blank" rel="noopener">Linux Smatch Drift</a> — IEEE Embedded Systems Letters 심사 중 (IEEE-ESL-Dec-26-1206, 2026.12.31 제출)</li>
+            <li><a href="https://github.com/leemgs/linux-fake-numa-bounds" target="_blank" rel="noopener">Linux NUMA Bounds</a> — IEEE Computer Architecture Letters 심사 중 (CAL-2026-12-0549, 2026.12.26 접수)</li>
             <li>RAMSES — IEEE Transactions on Industrial Informatics (TII-26-10009) · 심사 중</li>
             <li><a href="https://github.com/leemgs/uatimer" target="_blank" rel="noopener">UATimer</a> — IEEE Internet of Things Journal 심사 중</li>
             <li><a href="https://github.com/leemgs/relix" target="_blank" rel="noopener">ReLiX</a> — Journal of Network and Systems Management 심사 중</li>
-            <li><a href="https://github.com/leemgs/iot-ears" target="_blank" rel="noopener">EARS</a> — IEEE Sensors Journal 심사 중</li>
+            <li><a href="https://github.com/leemgs/iot-ears" target="_blank" rel="noopener">EARS</a> — IEEE Sensors Journal 심사 중 (Sensors-119911-2026)</li>
+            <li><a href="https://github.com/leemgs/heap-memory-safeguard" target="_blank" rel="noopener">Heap Memory Safeguard (HMS)</a> — 공개 연구 산출물</li>
+            <li><a href="https://github.com/leemgs/sched_brs" target="_blank" rel="noopener">SCHED_BRS</a> — IEEE Transactions on Mobile Computing 2026 게재</li>
             <li><a href="https://github.com/leemgs/nnstreamer" target="_blank" rel="noopener">NNStreamer</a> — ACM/IEEE ICSE-SEIP 2021 · Samsung Best Paper Award 2021 (Gold)</li>
           </ul>
         </div>
@@ -169,14 +184,29 @@
     </div>
   </section>
 
-  <section class="section section-alt">
+  <section class="section section-alt" id="archive">
     <div class="container reveal">
-      <h2 class="section-title">출판 · 원고 아카이브</h2>
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Publications &amp; Manuscripts</p>
+          <h2 class="section-title">출판 · 원고 아카이브</h2>
+        </div>
+        <span class="project-total"><strong>27</strong> items · 2027-01-01</span>
+      </div>
       <p class="section-lead">
         동료심사 논문, 학회 발표, 프리프린트, 투고·심사 중 원고를 유형·상태·연도로 정리합니다.
-        <strong>2026년 12월 20일 기준</strong> 공개 가능한 정보로 갱신했으며, 심사 중 원고의 상태는 변경될 수 있습니다.
+        <strong>2027년 1월 1일 기준</strong> 공개 가능한 정보로 갱신했으며, 심사 중 원고의 상태는 변경될 수 있습니다.
         투고 중인 원고의 전문·접수번호 등 상세 정보는 공개가 확정되면 연결합니다.
       </p>
+
+      <p class="update-note">
+        <span aria-hidden="true">✎</span>
+        <span><strong>2027-01-01 갱신</strong> — Truthprint·SemantOS가 ACL ARR 2027 (January)에, VIGIL이 IJCAI 2027 Main Track에 제출되어 <em>심사 중</em>으로 전환되었습니다.
+        IEEE Embedded Systems Letters(Smatch Across 14 Years)와 IEEE Computer Architecture Letters(NUMA Emulation) 신규 원고 2건을 추가했고,
+        ORION은 Nature Computational Science 편집 결정(2026.12.23) 후 재투고 준비 상태로 정리했습니다. 검색창에서 <code>/</code> 키를 누르면 바로 검색할 수 있습니다.</span>
+      </p>
+
+      <div class="archive-summary" id="archive-summary" aria-label="상태별 요약"></div>
 
       <div class="archive-tools" id="archive-tools" hidden>
         <div class="archive-search">
@@ -202,6 +232,40 @@
       </div>
 
       <div class="pub-list" id="pub-list">
+        <article class="pub-item hover-raise" data-pub-id="manuscript-2026-esl-smatch-drift" data-type="Manuscript" data-status="review" data-pub-year="2026" data-order="-1">
+          <div class="pub-header">
+            <div class="pub-meta">
+              <span class="pub-year">2026</span>
+              <span class="pub-type">Manuscript</span>
+            </div>
+            <div class="pub-header-actions">
+              <span class="pub-status status-review">심사 중</span>
+              <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
+            </div>
+          </div>
+          <h3 class="pub-title">Bounding Static-Analysis Drift in Linux: Smatch Across 14 Years</h3>
+          <p class="pub-venue">IEEE Embedded Systems Letters · IEEE-ESL-Dec-26-1206 · 2026.12.31 제출</p>
+          <p class="pub-abstract">2012년 Linux 3.3-rc 스트림과 2026년 Linux 7.4(2026-12-20 mainline) 앵커에서 Smatch 정적분석 경고의 14년 이동을 로그 기반으로 재현·감사한 연구. 재현 가능한 공개 산출물과 4쪽 원고를 함께 공개합니다.</p>
+          <a class="pub-link" href="https://github.com/leemgs/linux-smatch-drift" target="_blank" rel="noopener">저장소 보기 →</a>
+        </article>
+
+        <article class="pub-item hover-raise" data-pub-id="manuscript-2026-cal-numa-bounds" data-type="Manuscript" data-status="review" data-pub-year="2026" data-order="-2">
+          <div class="pub-header">
+            <div class="pub-meta">
+              <span class="pub-year">2026</span>
+              <span class="pub-type">Manuscript</span>
+            </div>
+            <div class="pub-header-actions">
+              <span class="pub-status status-review">심사 중</span>
+              <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
+            </div>
+          </div>
+          <h3 class="pub-title">Closed-Form Skew Bounds and DMA-Anchor Safety for Memory-Holey Linux NUMA Emulation</h3>
+          <p class="pub-venue">IEEE Computer Architecture Letters · CAL-2026-12-0549 · 2026.12.26 접수</p>
+          <p class="pub-abstract">메모리 구멍이 있는 Linux <code>numa=fake</code> 에뮬레이션을 대상으로 폐형(closed-form) 왜곡 한계와 DMA 앵커 안전성을 2012–2026년 부트 증거·상류 커널 소스 스냅샷(v3.3-rc2, v6.12, v7.4)으로 분석한 4쪽 이하 레터.</p>
+          <a class="pub-link" href="https://github.com/leemgs/linux-fake-numa-bounds" target="_blank" rel="noopener">저장소 보기 →</a>
+        </article>
+
         <article class="pub-item hover-raise" data-pub-id="journal-2026-esl-uatimer" data-type="Journal Article" data-status="published" data-pub-year="2026" data-order="0">
           <div class="pub-header">
             <div class="pub-meta">
@@ -440,54 +504,54 @@
           <a class="pub-link" href="https://arxiv.org/abs/2601.18308" target="_blank" rel="noopener">arXiv 보기 →</a>
         </article>
 
-        <article class="pub-item hover-raise" data-pub-id="manuscript-2027-acl-truthprint" data-type="Manuscript" data-status="prep" data-pub-year="2027" data-order="14">
+        <article class="pub-item hover-raise" data-pub-id="manuscript-2027-acl-truthprint" data-type="Manuscript" data-status="review" data-pub-year="2027" data-order="14">
           <div class="pub-header">
             <div class="pub-meta">
               <span class="pub-year">2027</span>
               <span class="pub-type">Manuscript</span>
             </div>
             <div class="pub-header-actions">
-              <span class="pub-status status-prep">투고 준비</span>
+              <span class="pub-status status-review">심사 중</span>
               <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
             </div>
           </div>
-          <h3 class="pub-title">Truthprint: Meaning Entropy, Not Tag Length, Bounds Authenticated Semantic Provenance Under Translation</h3>
-          <p class="pub-venue">ACL ARR 2027 (January) · 투고 준비</p>
-          <p class="pub-abstract">의미 불변 계약에 인증·오류정정 페이로드를 인코딩해 패러프레이즈·번역에도 견디는 시맨틱 워터마킹. Python 참조 구현과 평가 자료를 저장소에 공개.</p>
+          <h3 class="pub-title">Truthprint: Contract-Collision Entropy Sets a Conditional Floor for Semantic Provenance Under Translation—A Closed-Domain Feasibility Study</h3>
+          <p class="pub-venue">ACL ARR 2027 (January) · 2026.12.31 제출 · 심사 중</p>
+          <p class="pub-abstract">의미 보존 변형에도 살아남는 인증 시맨틱 워터마킹. 문장의 진리조건을 ‘불변 계약’으로 고정하고 표현 자유도에만 페이로드를 싣는 방식을 제안합니다. 4,800건 NLLB 번역과 120개 오픈도메인 문장, 사전등록 위키백과 검사에서의 한계(어휘 홀드아웃 0.000, 사전등록 검사 실패)를 함께 보고하는 폐쇄 도메인 타당성 연구입니다.</p>
           <a class="pub-link" href="https://github.com/leemgs/truthprint" target="_blank" rel="noopener">저장소 보기 →</a>
         </article>
 
-        <article class="pub-item hover-raise" data-pub-id="manuscript-2027-acl-vigil" data-type="Manuscript" data-status="prep" data-pub-year="2027" data-order="15">
+        <article class="pub-item hover-raise" data-pub-id="manuscript-2027-ijcai-vigil" data-type="Manuscript" data-status="review" data-pub-year="2027" data-order="15">
           <div class="pub-header">
             <div class="pub-meta">
               <span class="pub-year">2027</span>
               <span class="pub-type">Manuscript</span>
             </div>
             <div class="pub-header-actions">
-              <span class="pub-status status-prep">투고 준비</span>
+              <span class="pub-status status-review">심사 중</span>
               <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
             </div>
           </div>
-          <h3 class="pub-title">Supersession Is Not a Date: Validity-Interval Gating of Legal Precedent for Product–Litigation Risk Entailment</h3>
-          <p class="pub-venue">ACL ARR 2027 (January) · 투고 준비</p>
-          <p class="pub-abstract">판례의 대체(supersession) 여부를 날짜가 아닌 유효구간으로 판정해 제품·소송 리스크 함의를 근거와 함께 검증하는 게이트(VIGIL).</p>
+          <h3 class="pub-title">Supersession Is Not a Date: An Oracle-Status Audit of Validity-Interval Gating for Product–Litigation Risk Entailment</h3>
+          <p class="pub-venue">IJCAI 2027 Main Track · 2026.12.31 제출 · 심사 중</p>
+          <p class="pub-abstract">판례의 대체(supersession) 여부를 날짜가 아닌 유효구간으로 판정해 제품·소송 리스크 함의를 근거와 함께 검증하는 게이트(VIGIL). 유효성 참조가 벤치마크별 상태 계층에 의존한다는 점, 유효성은 비단조적이라는 점, 단일 저자 라벨의 한계를 부정적 결과(negative-result) 감사로 검토합니다.</p>
           <a class="pub-link" href="https://github.com/leemgs/vigil" target="_blank" rel="noopener">저장소 보기 →</a>
         </article>
 
-        <article class="pub-item hover-raise" data-pub-id="manuscript-2027-acl-semantos" data-type="Manuscript" data-status="prep" data-pub-year="2027" data-order="16">
+        <article class="pub-item hover-raise" data-pub-id="manuscript-2027-acl-semantos" data-type="Manuscript" data-status="review" data-pub-year="2027" data-order="16">
           <div class="pub-header">
             <div class="pub-meta">
               <span class="pub-year">2027</span>
               <span class="pub-type">Manuscript</span>
             </div>
             <div class="pub-header-actions">
-              <span class="pub-status status-prep">투고 준비</span>
+              <span class="pub-status status-review">심사 중</span>
               <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
             </div>
           </div>
-          <h3 class="pub-title">Cited but Not Correct: Auditing Decisions, Citations and Claims in Evidence-Grounded LLM Advice</h3>
-          <p class="pub-venue">ACL ARR 2027 (January) · 투고 준비</p>
-          <p class="pub-abstract">증거를 인용한 LLM 조언의 결정·인용·수량 주장·근거 의존도를 층위별로 감사하는 평가 프로토콜. Linux 커널·SQLite 설정 조언 사례로 실측.</p>
+          <h3 class="pub-title">Cited but Not Correct: Auditing Decisions, Citations and Claims in Evidence-Grounded LLM Advice on a Single-Host Kernel Task</h3>
+          <p class="pub-venue">ACL ARR 2027 (January) · 2026.12.31 제출 · 심사 중</p>
+          <p class="pub-abstract">증거를 인용한 LLM 조언의 결정·인용·수량 주장·근거 의존도를 층위별로 감사하는 평가 프로토콜. 단일 호스트 4-라벨 커널 과제에서 10개 LLM을 동등 정보 비-LLM 선택자와 비교하고, 인용의 252/260건이 선택 라벨을 편향하는 사실·수치 주장 오류를 측정합니다.</p>
           <a class="pub-link" href="https://github.com/leemgs/semantos" target="_blank" rel="noopener">저장소 보기 →</a>
         </article>
 
@@ -537,7 +601,7 @@
             </div>
           </div>
           <h3 class="pub-title">Rethinking Human-in-the-Loop for LLM-Based Information Analysis: Risk-Adaptive Oversight, Selective Verification, and Continuous Learning</h3>
-          <p class="pub-venue">IEEE Transactions on Human-Machine Systems · 2026.12.18 제출</p>
+          <p class="pub-venue">IEEE Transactions on Human-Machine Systems · THMS-26-12-1191 · 2026.12.18 제출</p>
           <p class="pub-abstract">모델 신뢰도가 아니라 예상 손실 기반으로 주장 수준의 휴먼 개입(라벨·검증·비교·판정·거버넌스)을 선택하는 위험 적응형 HITL 프레임워크.</p>
           <a class="pub-link" href="https://github.com/leemgs/raise" target="_blank" rel="noopener">저장소 보기 →</a>
         </article>
@@ -554,7 +618,7 @@
             </div>
           </div>
           <h3 class="pub-title">EARS: A Reproducible Reference Pipeline and a Protocol Audit for Three-Class Acoustic Scene Classification on a Cortex-M4 IoT Node</h3>
-          <p class="pub-venue">IEEE Sensors Journal · 2026.12.18 제출</p>
+          <p class="pub-venue">IEEE Sensors Journal · Sensors-119911-2026 · 2026.12.18 제출</p>
           <p class="pub-abstract">Cortex-M4 IoT 노드(STM32)에서의 3-class 음향 장면 분류를 위한 재현 가능 파이프라인과 평가 프로토콜 감사. TFLite INT8 양자화·배포 예산 포함.</p>
           <a class="pub-link" href="https://github.com/leemgs/iot-ears" target="_blank" rel="noopener">저장소 보기 →</a>
         </article>
@@ -576,20 +640,20 @@
           <a class="pub-link" href="https://github.com/leemgs/uatimer" target="_blank" rel="noopener">저장소 보기 →</a>
         </article>
 
-        <article class="pub-item hover-raise" data-pub-id="manuscript-2026-orion" data-type="Manuscript" data-status="review" data-pub-year="2026" data-order="22">
+        <article class="pub-item hover-raise" data-pub-id="manuscript-2026-orion" data-type="Manuscript" data-status="prep" data-pub-year="2026" data-order="22">
           <div class="pub-header">
             <div class="pub-meta">
               <span class="pub-year">2026</span>
               <span class="pub-type">Manuscript</span>
             </div>
             <div class="pub-header-actions">
-              <span class="pub-status status-review">심사 중</span>
+              <span class="pub-status status-prep">투고 준비</span>
               <button type="button" class="bookmark-btn" aria-pressed="false" aria-label="이 출판물 저장하기" title="저장하기">☆</button>
             </div>
           </div>
           <h3 class="pub-title">ORION: Separating Memory Capacity from Data Movement in Neural Network Inference</h3>
-          <p class="pub-venue">Nature Computational Science · 2026.12.17 제출</p>
-          <p class="pub-abstract">빠른 메모리 용량(R_C)과 데이터 이동(R_B)을 분리해 계층 메모리 운영점을 기술하는 분석 프레임워크와 공개 측정 프로토콜.</p>
+          <p class="pub-venue">Nature Electronics 재투고 준비 · Nature Computational Science 편집 결정 (2026.12.23)</p>
+          <p class="pub-abstract">빠른 메모리 용량(R_C)과 데이터 이동(R_B)을 분리해 계층 메모리 운영점을 기술하는 분석 프레임워크와 공개 측정 프로토콜. 2026.12.17 Nature Computational Science 제출 후 2026.12.23 편집 결정을 받아 Nature Portfolio 내 재투고를 준비합니다.</p>
           <a class="pub-link" href="https://github.com/leemgs/orion" target="_blank" rel="noopener">저장소 보기 →</a>
         </article>
 
@@ -689,12 +753,12 @@
     </div>
     <div class="footer-bottom">
       <p>© <span id="year"></span> AI Society Research Lab. All rights reserved.</p>
-      <p>Non-profit · Independent Research · Built with HTML &amp; CSS · Hosted on GitHub Pages</p>
+      <p class="footer-updated">최종 업데이트 2027-01-01 · Non-profit · Independent Research · Hosted on GitHub Pages</p>
     </div>
   </div>
 </footer>
 
 <button class="to-top" aria-label="맨 위로 이동">↑</button>
-<script src="assets/main.js?v=20261229-1" defer></script>
+<script src="assets/main.js?v=20270101-1" defer></script>
 </body>
 </html>
