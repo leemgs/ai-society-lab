@@ -2707,3 +2707,64 @@ code {
   color: var(--ink-2);
   word-break: break-word;
 }
+
+/* Evidence-linked visuals: readable with no JavaScript or external graphics. */
+.evidence-viz {
+  margin: 1.4rem 0 2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: clamp(1rem, 2.6vw, 1.7rem);
+  min-width: 0;
+}
+.evidence-viz figcaption {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  line-height: 1.4;
+  margin-bottom: 1rem;
+}
+.evidence-viz-source {
+  color: var(--muted);
+  font-size: .875rem;
+  margin-top: 1rem;
+  line-height: 1.6;
+}
+.ev-map, .ev-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr));
+  gap: .75rem;
+  list-style: none;
+  padding: 0;
+}
+.ev-map li, .ev-flow li { min-width: 0; }
+.ev-map a, .ev-flow li {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  height: 100%;
+  padding: .85rem 1rem;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  color: var(--text);
+  border-radius: var(--radius);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.ev-map a:hover, .ev-map a:focus-visible {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+.ev-map a span:last-child, .ev-flow p { color: var(--muted); font-size: .9rem; }
+.ev-step { font: 700 .8rem var(--font-mono); color: var(--accent); }
+.ev-flow li { position: relative; }
+.ev-bars { display: grid; gap: .85rem; list-style: none; padding: 0; }
+.ev-bar-label { display: flex; align-items: baseline; flex-wrap: wrap; gap: .35rem 1rem; justify-content: space-between; font-size: .95rem; }
+.ev-bar-label span { font-family: var(--font-mono); color: var(--muted); }
+.ev-bar { height: .8rem; background: var(--bg-alt); border: 1px solid var(--line); border-radius: 2px; overflow: hidden; }
+.ev-bar > span { display: block; height: 100%; background: var(--accent); }
+@media (max-width: 480px) {
+  .ev-map, .ev-flow { grid-template-columns: minmax(0, 1fr); }
+}
