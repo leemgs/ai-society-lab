@@ -23,7 +23,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" />
-  <link rel="stylesheet" href="assets/style.css?v=20270102-1" />
+  <link rel="stylesheet" href="assets/style.css?v=20270102-2" />
   <noscript><style>.reveal { opacity: 1; transform: none; }</style></noscript>
 </head>
 <body>
@@ -113,42 +113,47 @@
         작고 독립적인 연구 이니셔티브이지만, 연구의 신뢰성과 공개성을 위해 다음 원칙을 지킵니다.
       </p>
       <figure class="evidence-viz">
-  <figcaption>연구 운영 원칙을 실천하는 흐름</figcaption>
-  <ol class="ev-flow"><li><span class="ev-step">01</span><strong>질문과 증거</strong><p>사례·데이터·측정 근거</p></li><li><span class="ev-step">02</span><strong>검증과 한계</strong><p>재현 가능성 및 일반화 범위</p></li><li><span class="ev-step">03</span><strong>공개와 책임</strong><p>코드·기록 공개, 이해관계·잠재적 피해 점검</p></li></ol>
-  <p class="evidence-viz-source">근거: 바로 아래 여섯 운영 원칙을 요약한 개념도. 실제 연구 절차의 고정 순서나 인증을 의미하지 않습니다.</p>
+  <figcaption>연구 신뢰성을 점검하는 3개 관점</figcaption>
+  <p class="ev-context">아래 여섯 원칙을 읽고 검증할 때 서로 연결되는 질문을 묶었습니다.</p>
+  <div class="ev-lens">
+    <article><strong>01 · 증거가 있는가?</strong><a href="#principle-evidence">증거에서 시작한다</a><a href="#principle-limits">한계를 함께 쓴다</a></article>
+    <article><strong>02 · 다시 확인할 수 있는가?</strong><a href="#principle-open">공개를 기본값으로 한다</a><a href="#principle-repro">재현 가능하게 설계한다</a></article>
+    <article><strong>03 · 누구에게 책임지는가?</strong><a href="#principle-interest">이해관계를 밝힌다</a><a href="#principle-human">사람을 먼저 생각한다</a></article>
+  </div>
+  <p class="evidence-viz-source">근거: 아래 여섯 운영 원칙의 연결 관계. 평가 인증이나 정해진 절차가 아닙니다.</p>
 </figure>
       <div class="principles">
-        <div class="principle">
+        <div class="principle" id="principle-evidence">
           <div>
             <h3>증거에서 시작한다</h3>
             <p>주장보다 사례·데이터·재현 가능한 분석을 우선합니다. 불확실성은 불확실성으로 표기합니다.</p>
           </div>
         </div>
-        <div class="principle">
+        <div class="principle" id="principle-limits">
           <div>
             <h3>한계를 함께 쓴다</h3>
             <p>합성 데이터, 표본 범위, 일반화의 한계를 숨기지 않습니다. 측정하지 않은 것은 주장하지 않습니다.</p>
           </div>
         </div>
-        <div class="principle">
+        <div class="principle" id="principle-open">
           <div>
             <h3>공개를 기본값으로 한다</h3>
             <p>가능한 범위에서 리포트·데이터·코드를 GitHub에 공개하고, 누구나 검증할 수 있게 합니다.</p>
           </div>
         </div>
-        <div class="principle">
+        <div class="principle" id="principle-interest">
           <div>
             <h3>이해관계를 밝힌다</h3>
             <p>연구 자금·협력 관계 등 잠재적 이해충돌이 있다면 명시하고, 독립성을 최우선으로 지킵니다.</p>
           </div>
         </div>
-        <div class="principle">
+        <div class="principle" id="principle-human">
           <div>
             <h3>사람을 먼저 생각한다</h3>
             <p>연구 대상이 사람과 사회인 만큼, 취약한 이용자와 잠재적 피해를 항상 고려합니다.</p>
           </div>
         </div>
-        <div class="principle">
+        <div class="principle" id="principle-repro">
           <div>
             <h3>재현 가능하게 설계한다</h3>
             <p>코드·측정 기록·분석 스크립트를 함께 공개해 제3자가 결과를 다시 확인할 수 있도록 합니다.</p>
