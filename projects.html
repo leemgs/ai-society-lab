@@ -71,25 +71,25 @@
 
   <nav class="pipe-nav" aria-label="프로젝트 그룹 바로가기">
     <div class="container pipe-nav-inner">
-      <a class="pipe-link" href="#group-trust"><span class="pipe-idx">01</span>출처·진정성·감사 (5)</a>
-      <a class="pipe-link" href="#group-policy"><span class="pipe-idx">02</span>정책·공공 의사결정 (6)</a>
-      <a class="pipe-link" href="#group-systems"><span class="pipe-idx">03</span>온디바이스·시스템 (9)</a>
+      <a class="pipe-link" href="#group-trust"><span class="pipe-idx">01</span><span>출처·진정성·감사 (<span data-project-group-count="trust">5</span>)</span></a>
+      <a class="pipe-link" href="#group-policy"><span class="pipe-idx">02</span><span>정책·공공 의사결정 (<span data-project-group-count="policy">6</span>)</span></a>
+      <a class="pipe-link" href="#group-systems"><span class="pipe-idx">03</span><span>온디바이스·시스템 (<span data-project-group-count="systems">9</span>)</span></a>
     </div>
   </nav>
 
   <section class="section">
     <div class="container reveal">
-      <p class="project-total"><strong>20</strong> public repositories &amp; artifacts · 주제별 3개 그룹</p>
+      <p class="project-total"><strong data-project-total>20</strong> public repositories &amp; artifacts · 주제별 3개 그룹</p>
 
       <figure class="evidence-viz ev-project-map">
   <figcaption>어떤 연구 산출물을 찾고 계신가요?</figcaption>
-  <p class="ev-context">현재 20개 프로젝트 카드의 분류를 비율로 나타냈습니다. 그래프에서 필요한 주제를 선택하면 해당 목록으로 이동합니다.</p>
+  <p class="ev-context">현재 <span data-project-total>20</span>개 프로젝트 카드의 분류를 비율로 나타냈습니다. 그래프에서 필요한 주제를 선택하면 해당 목록으로 이동합니다.</p>
   <ul class="ev-bars">
-    <li><a href="#group-trust"><div class="ev-bar-label"><strong>출처 · 진정성 · 감사</strong><span>5 / 20</span></div><div class="ev-bar" aria-hidden="true"><span style="width:25%"></span></div><span class="ev-context">AI 답변·인용·문서의 근거와 정확성 확인 →</span></a></li>
-    <li><a href="#group-policy"><div class="ev-bar-label"><strong>정책 · 공공 의사결정</strong><span>6 / 20</span></div><div class="ev-bar" aria-hidden="true"><span style="width:30%"></span></div><span class="ev-context">위험·정책·재난 대응 및 공공 데이터 탐색 →</span></a></li>
-    <li><a href="#group-systems"><div class="ev-bar-label"><strong>온디바이스 · 시스템</strong><span>9 / 20</span></div><div class="ev-bar" aria-hidden="true"><span style="width:45%"></span></div><span class="ev-context">메모리·전력·런타임·리눅스 시스템 성능과 안전성 검토 →</span></a></li>
+    <li data-project-group="trust"><a href="#group-trust"><div class="ev-bar-label"><strong>출처 · 진정성 · 감사</strong><span>5 / 20</span></div><div class="ev-bar" aria-hidden="true"><span style="width:25%"></span></div><span class="ev-context">AI 답변·인용·문서의 근거와 정확성 확인 →</span></a></li>
+    <li data-project-group="policy"><a href="#group-policy"><div class="ev-bar-label"><strong>정책 · 공공 의사결정</strong><span>6 / 20</span></div><div class="ev-bar" aria-hidden="true"><span style="width:30%"></span></div><span class="ev-context">위험·정책·재난 대응 및 공공 데이터 탐색 →</span></a></li>
+    <li data-project-group="systems"><a href="#group-systems"><div class="ev-bar-label"><strong>온디바이스 · 시스템</strong><span>9 / 20</span></div><div class="ev-bar" aria-hidden="true"><span style="width:45%"></span></div><span class="ev-context">메모리·전력·런타임·리눅스 시스템 성능과 안전성 검토 →</span></a></li>
   </ul>
-  <p class="evidence-viz-source">자료: 아래 3개 프로젝트 그룹의 카드 집계. 개수는 성과·품질 순위가 아닙니다.</p>
+  <p class="evidence-viz-source">자료: 아래 3개 프로젝트 그룹의 카드 집계. 페이지의 카드 수에서 자동 산출합니다. 개수는 성과·품질 순위가 아닙니다.</p>
 </figure>
       <div class="project-group" id="group-trust">
         <div class="project-group-head">
@@ -346,5 +346,6 @@
 
 <button class="to-top" aria-label="맨 위로 이동">↑</button>
 <script src="assets/main.js?v=20270101-1" defer></script>
+<script src="assets/portfolio-viz.js?v=1" defer></script>
 </body>
 </html>
